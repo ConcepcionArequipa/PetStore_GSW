@@ -1,0 +1,18 @@
+{
+  "id": 0,
+  "category": {
+    "id": 0,
+    "name": "perros"
+  },
+  "name": "Dobby Actualizado",
+  "photoUrls": [
+    "string"
+  ],
+  "tags": [
+    {
+      "id": 0,
+      "name": "mascota-fiel"
+    }
+  ],
+  "status": "sold"
+}
